@@ -3,7 +3,7 @@
  * Plugin Name:       DawidKreator Bulk Category Editor for WooCommerce
  * Plugin URI:        https://wordpress.org/plugins/dawidkreator-bulk-category-editor-for-woocommerce/
  * Description:       Add, remove, or replace product categories from the native WooCommerce product bulk editor.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WBCE_VERSION', '1.1.0' );
+define( 'WBCE_VERSION', '1.1.1' );
 define( 'WBCE_PLUGIN_FILE', __FILE__ );
 define( 'WBCE_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'WBCE_TEXT_DOMAIN', 'dawidkreator-bulk-category-editor-for-woocommerce' );

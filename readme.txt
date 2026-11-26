@@ -1,10 +1,11 @@
 === DawidKreator Bulk Category Editor for WooCommerce ===
 Contributors: kreatywnyonline
+Donate link: https://paypal.me/rozwoj
 Tags: woocommerce, products, categories, bulk-edit
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Requires Plugins: woocommerce
@@ -28,6 +29,12 @@ If you need products “out of” the default category, create your own category
 After you click **Update**, a confirmation dialog shows what will change. Categories are then updated in small batches with a progress bar, and the other bulk edit fields (price, stock, etc.) are saved by WooCommerce as usual. The confirmation for **Add** can be turned off per user; **Remove** and **Replace** always ask.
 
 No extra admin menus, no custom product screens, and no changes to storefront behavior.
+
+== Screenshots ==
+
+1. Add, Remove, and Replace on the native product bulk edit screen.
+2. Replace one category with another.
+3. Confirmation, progress bar, and automatic close when done.
 
 == Installation ==
 
@@ -56,12 +63,19 @@ No. You choose the name and you create it once in WooCommerce. Then use Add / Re
 
 == Changelog ==
 
+= 1.1.1 =
+* Donate link on the WordPress.org plugin page.
+* Confirmed compatible with WordPress 7.2 (readme metadata).
+
 = 1.1.0 =
 * Distinctive plugin name and slug for the WordPress.org directory.
 * Sanitize request fields as they are read.
 * Translations via translate.wordpress.org after approval.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Directory listing metadata only. No change to bulk edit behaviour.
 
 = 1.1.0 =
 Please deactivate the previous copy, then install this version (new folder name).
